@@ -1,0 +1,39 @@
+/* إضافة بعض التنسيقات البسيطة لصفحة التسجيل */
+#register-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#register-container h2 {
+  text-align: center;
+}
+
+#register-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+#register-container form label {
+  margin-top: 10px;
+}
+
+#register-container form input {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#register-container form button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
